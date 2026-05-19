@@ -1,89 +1,90 @@
 # Python Text Encryptor CLI
 
-Ferramenta de criptografia de texto em linha de comando desenvolvida com **Python**, focada em manipulação de strings, organização de código e boas práticas de programação.
+A command-line text encryption tool developed with Python, focused on string manipulation, code organization, and programming best practices.
 
 ---
 
-## Sobre o projeto
+## About the Project
 
-Este projeto permite criptografar mensagens a partir de um arquivo de texto utilizando diferentes métodos clássicos de transformação.
+This project allows users to encrypt messages from a text file using different classic transformation methods.
 
-O sistema lê uma mensagem de um arquivo (`mensagem.txt`), aplica o método escolhido pelo usuário e salva o resultado em um novo arquivo.
-
----
-
-## Funcionalidades
-
-* Inversão de mensagem (palavras e ordem)
-* Deslocamento de letras (Cifra de César)
-* Substituição de caracteres (alfabeto rotacionado)
-* Leitura e escrita de arquivos `.txt`
-* Interface interativa via terminal (CLI)
+The system reads a message from a file (`mensagem.txt`), applies the encryption method selected by the user, and saves the result into a new file.
 
 ---
 
-## Tecnologias utilizadas
+## Features
+
+* Message inversion (words and order)
+* Letter shifting (Caesar Cipher)
+* Character substitution (rotated alphabet)
+* `.txt` file reading and writing
+* Interactive terminal interface (CLI)
+
+---
+
+## Technologies Used
 
 * Python 3
-* Manipulação de arquivos
-* Estruturas de controle e funções
-* Biblioteca padrão (`string`)
+* File manipulation
+* Control structures and functions
+* Standard library (`string`)
 
 ---
 
-## Estrutura do projeto
+## Project Structure
 
-```
-projeto/
- ├── main.py          # Interface principal (menu)
- ├── crypto.py        # Lógica de criptografia
- ├── file_handler.py  # Leitura e escrita de arquivos
- └── mensagem.txt     # Arquivo de entrada
+```bash
+project/
+ ├── main.py          # Main interface (menu)
+ ├── crypto.py        # Encryption logic
+ ├── file_handler.py  # File reading and writing
+ └── mensagem.txt     # Input file
 ```
 
 ---
 
-## Como executar
+## How to Run
 
-### 1. Clone o repositório
+### 1. Clone the repository
 
-```
-git clone https://github.com/seu-usuario/python-text-encryptor-cli.git
+```bash
+git clone https://github.com/your-username/python-text-encryptor-cli.git
+
 cd python-text-encryptor-cli
 ```
 
 ---
 
-### 2. Crie o arquivo de entrada
+### 2. Create the input file
 
-Crie um arquivo chamado:
+Create a file named:
 
-```
+```text
 mensagem.txt
 ```
 
-Exemplo de conteúdo:
+Example content:
 
-```
-ola mundo isso é um teste
+```text
+hello world this is a test
 ```
 
 ---
 
-### 3. Execute o programa
+### 3. Run the program
 
-```
+```bash
 python main.py
 ```
 
 ---
 
-## Como funciona
+## How It Works
 
-1. O programa lê o conteúdo de `mensagem.txt`
-2. Exibe um menu com opções de criptografia
-3. O usuário escolhe o método
-4. O resultado é salvo automaticamente em um novo arquivo:
+1. The program reads the content of `mensagem.txt`
+2. Displays a menu with encryption options
+3. The user selects the desired method
+4. The result is automatically saved into a new file:
 
 * `mensagem_invertida.txt`
 * `mensagem_deslocada.txt`
@@ -91,17 +92,17 @@ python main.py
 
 ---
 
-## Objetivo
+## Learning Goals
 
-Este projeto foi desenvolvido com o objetivo de praticar:
+This project was developed to practice:
 
-* Organização de código em múltiplos arquivos
-* Separação de responsabilidades
-* Manipulação de strings
-* Estruturação de projetos Python
+* Code organization across multiple files
+* Separation of responsibilities
+* String manipulation
+* Python project structuring
 
 ---
 
-## Autor
+## Author
 
-Desenvolvido por **Danyel França**
+Developed by Danyel França
